@@ -1,0 +1,11 @@
+{
+  "name": "engkit-engineering-solvers",
+  "version": "1.2.0",
+  "description": "1,239 deterministic physical & applied engineering solvers, 1,104 NIST/CODATA constants, and SI/US unit conversions via EngKit.io MCP.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "engkit": {
+      "httpUrl": "https://mcp.engkit.io/v1?src=gemini_ext"
+    }
+  }
+}

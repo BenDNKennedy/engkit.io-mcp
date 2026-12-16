@@ -1,0 +1,59 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "engkit-engineering-solvers",
+  "version": "1.2.0",
+  "description": "1,239 deterministic physical & applied engineering solvers, 1,104 NIST/CODATA constants, and SI/US unit conversions.",
+  "author": {
+    "name": "Ben Kennedy",
+    "email": "hello@engkit.io",
+    "url": "https://engkit.io"
+  },
+  "homepage": "https://engkit.io/mcp",
+  "repository": "https://github.com/BenDNKennedy/engkit.io-mcp",
+  "license": "MIT",
+  "keywords": [
+    "engineering",
+    "mechanical",
+    "electrical",
+    "civil",
+    "structural",
+    "chemical",
+    "thermodynamics",
+    "physics",
+    "units",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/",
+  "extensions": {
+    "com.openai": {
+      "auth": {
+        "type": "oauth",
+        "authorizationUrl": "https://engkit.io/oauth/authorize",
+        "tokenUrl": "https://mcp.engkit.io/oauth/token",
+        "scopes": [
+          "mcp:tools"
+        ],
+        "client": {
+          "mode": "provided",
+          "clientId": "engkit-mcp-public"
+        }
+      },
+      "interface": {
+        "displayName": "EngKit.io Engineering Solvers",
+        "shortDescription": "1,239 deterministic engineering solvers",
+        "longDescription": "Execute deterministic physical and applied engineering calculations across 1,239 unit-checked solvers, 1,104 NIST/CODATA physical and material constants, and compound SI/US unit conversions spanning Mechanical & Aerospace, Electrical & Computer, Civil & Structural, Chemical & Process, and Engineering Math & Physics. Search solvers by keyword or governing standard (ACI 318, AISC 360, ASCE 7, IPC-2221A, API 520, ASME), inspect exact parameter contracts, run single-point calculations or 1D parametric trade-study sweeps with inline interactive plots and schematics, and open pre-filled Glass-Box verification workbenches on EngKit.io.",
+        "developerName": "EngKit.io",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "logo": "./assets/logo.png",
+        "websiteURL": "https://engkit.io/mcp",
+        "privacyPolicyURL": "https://engkit.io/privacy",
+        "termsOfServiceURL": "https://engkit.io/terms",
+        "defaultPrompt": "Calculate external PCB trace width for 5 A on 1 oz copper with a 10 C temperature rise per IPC-2221A using EngKit.io."
+      }
+    }
+  }
+}

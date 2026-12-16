@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "engkit": {
+      "type": "streamable-http",
+      "url": "https://mcp.engkit.io/v1",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://engkit.io/oauth/authorize",
+            "tokenUrl": "https://mcp.engkit.io/oauth/token",
+            "scopes": [
+              "mcp:tools"
+            ],
+            "client": {
+              "mode": "provided",
+              "clientId": "engkit-mcp-public"
+            }
+          }
+        }
+      }
+    }
+  }
+}

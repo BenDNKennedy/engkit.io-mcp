@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.engkit/mcp",
+  "title": "EngKit.io Engineering Solvers",
+  "description": "1,239 deterministic physical & applied engineering solvers with interactive plots and derivations.",
+  "version": "1.2.1",
+  "websiteUrl": "https://engkit.io/mcp",
+  "repository": {
+    "url": "https://github.com/BenDNKennedy/engkit.io-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://engkit.io/favicon.svg",
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "src": "https://engkit.io/favicon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.engkit.io/v1",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional for discovery; run_tool and run_parameter_sweep support OAuth 2.1 (auto-discovered) or Bearer ek_live_... API keys.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
