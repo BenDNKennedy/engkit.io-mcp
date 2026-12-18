@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "engkit": {
+      "type": "http",
+      "url": "https://mcp.engkit.io/v1"
+    }
+  }
+}
