@@ -18,7 +18,7 @@
 - **Official MCP Registry:** [`io.engkit/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/io.engkit%2Fmcp/versions/latest)
 - **Glama MCP Directory:** [`glama.ai/mcp/connectors/io.engkit/mcp`](https://glama.ai/mcp/connectors/io.engkit/mcp)
 - **Grok Build (Cursor) Directory:** [`grok-build.directory/plugins/engkitio-engineering-solvers`](https://grok-build.directory/plugins/engkitio-engineering-solvers)
-- **mcptry Playground:** [`[mcptry.com](https://mcptry.com/servers/io.engkit/mcp)`]([YOUR_EXACT_MCPTRY_URL](https://mcptry.com/servers/io.engkit/mcp))
+- **mcptry Playground:** [`[mcptry.com](https://mcptry.com/servers/io.engkit/mcp)`]([https://mcptry.com/servers/io.engkit/mcp](https://mcptry.com/servers/io.engkit/mcp))
 - **Claude AI Directory:** [`claudeai.directory/launches/engkit-io`](https://www.claudeai.directory/launches/engkit-io)
 
 **Live Streamable HTTP Endpoint:** [`https://mcp.engkit.io/v1`](https://mcp.engkit.io/v1)  
