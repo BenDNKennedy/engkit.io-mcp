@@ -52,7 +52,7 @@ gemini extensions install https://github.com/BenDNKennedy/engkit.io-mcp
 
 ---
 
-## 5 Engineering & Applied Science Disciplines (`1,239` Solvers)
+## 5 Engineering & Applied Science Disciplines (`1,261` Solvers)
 
 | Discipline (`domain`) | Solvers | Core Specialties & Governing Standards |
 | --- | ---: | --- |
@@ -70,7 +70,7 @@ All 6 tools declare orthogonal single responsibilities with strict read-only, de
 
 | Tool | Auth & Quota | Single Responsibility | Arguments |
 | --- | --- | --- | --- |
-| `search_tools` | Free, unauthenticated (`0` quota) | **Catalog discovery:** find matching `tool_id` entries across `1,239` physical & applied engineering solvers by keyword, discipline (`me_ae`, `ece`, `civil`, `chem`, `math_physics`), or standard (`ACI 318`, `AISC 360`, `ASCE 7`, `IPC-2221A`, `API 520`, `ASME`). | `query`, `domain?`, `standard?`, `limit?` (`1..20`) |
+| `search_tools` | Free, unauthenticated (`0` quota) | **Catalog discovery:** find matching `tool_id` entries across `1,261` physical & applied engineering solvers by keyword, discipline (`me_ae`, `ece`, `civil`, `chem`, `math_physics`), or standard (`ACI 318`, `AISC 360`, `ASCE 7`, `IPC-2221A`, `API 520`, `ASME`). | `query`, `domain?`, `standard?`, `limit?` (`1..20`) |
 | `get_tool_schema` | Free, unauthenticated (`0` quota) | **Parameter contract inspection:** retrieve exact input keys, required SI/US units, numeric bounds, defaults, enum options, output keys, and standard edition basis for one `tool_id`. | `tool_id` |
 | `run_tool` | OAuth 2.1 or API key (`1` call) | **Single-point solver execution:** evaluate one deterministic solver at a single operating point; returns unit-checked outputs, standard basis, inline plots/schematics (`ui://engkit/solver-view`), and a pre-filled Glass-Box verification link. | `tool_id`, `inputs` |
 | `run_parameter_sweep` | OAuth 2.1 or API key (`1` call) | **1D parametric trade study:** sweep one numeric input parameter across multiple operating points (`<= 5` points on Free, `<= 25` on Pro) while holding remaining baseline inputs constant. | `tool_id`, `base_inputs`, `sweep_param`, `values` |
