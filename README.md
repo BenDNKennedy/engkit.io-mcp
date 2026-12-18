@@ -27,20 +27,20 @@ Remote HTTP only — no local Node.js, Docker, or repo clone needed.
 
 ```bash
 # Claude Code (auto-discovers OAuth 2.1 on first solver run)
-claude mcp add --transport http engkit [https://mcp.engkit.io/v1](https://mcp.engkit.io/v1)
+claude mcp add --transport http engkit https://mcp.engkit.io/v1
 
 # Claude Code (headless / static API key)
-claude mcp add --transport http engkit [https://mcp.engkit.io/v1](https://mcp.engkit.io/v1) \
+claude mcp add --transport http engkit https://mcp.engkit.io/v1 \
   --header "Authorization: Bearer ek_live_YOUR_API_KEY"
 
 # Cursor CLI
-cursor --add-mcp '{"name":"engkit","url":"[https://mcp.engkit.io/v1](https://mcp.engkit.io/v1)"}'
+cursor --add-mcp '{"name":"engkit","url":"https://mcp.engkit.io/v1"}'
 
 # VS Code CLI
-code --add-mcp '{"name":"EngKit.io","type":"http","url":"[https://mcp.engkit.io/v1](https://mcp.engkit.io/v1)"}'
+code --add-mcp '{"name":"EngKit.io","type":"http","url":"https://mcp.engkit.io/v1"}'
 
 # Gemini CLI
-gemini extensions install [https://github.com/BenDNKennedy/engkit.io-mcp](https://github.com/BenDNKennedy/engkit.io-mcp)
+gemini extensions install https://github.com/BenDNKennedy/engkit.io-mcp
 ```
 
 ## Tools
