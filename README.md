@@ -1,12 +1,24 @@
 # EngKit.io — Deterministic Physical & Applied Engineering MCP Server
 
-[![Add to Cursor](https://img.shields.io/badge/Cursor-Add_EngKit.io_MCP-09090B?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com/en/install-mcp?name=engkit&config=eyJ1cmwiOiJodHRwczovL21jcC5lbmdraXQuaW8vdjEifQ%3D%3D)
-[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_EngKit.io_MCP-2563EB?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522engkit%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.engkit.io%252Fv1%2522%257D)
+[![Add to Cursor](https://img.shields.io/badge/Cursor-Add_EngKit.io_MCP-334155?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com/en/install-mcp?name=engkit&config=eyJ1cmwiOiJodHRwczovL21jcC5lbmdraXQuaW8vdjEifQ%3D%3D)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_EngKit.io_MCP-2563EB?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522engkit%2522%252C%2522type%2522%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fmcp.engkit.io%252Fv1%2522%257D)
 
-[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.engkit%2Fmcp-0F172A)](https://registry.modelcontextprotocol.io/v0.1/servers/io.engkit%2Fmcp/versions/latest)
-[![EngKit.io Engineering Solvers MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/io.engkit/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.engkit/mcp)
+## Registries & Directories
 
-<a href="https://www.claudeai.directory/launches/engkit-io" target="_blank" rel="noopener"><img src="https://www.claudeai.directory/badge/engkit-io?theme=dark" alt="EngKit.io - Listed on Claude AI Directory" width="220" height="54" /></a>
+<p>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.engkit%2Fmcp/versions/latest"><img src="https://img.shields.io/badge/MCP_Registry-io.engkit%2Fmcp-0284C7?style=flat" alt="Official MCP Registry" /></a>
+  <a href="https://grok-build.directory/plugins/engkitio-engineering-solvers"><img src="https://img.shields.io/badge/Grok_Build-Plugin_Directory-4F46E5?style=flat" alt="Grok Build Directory" /></a>
+  <a href="https://glama.ai/mcp/connectors/io.engkit/mcp"><img src="https://glama.ai/mcp/connectors/io.engkit/mcp/badges/score.svg" alt="EngKit.io Engineering Solvers MCP connector – tool definition quality and endpoint health on Glama" /></a>
+</p>
+
+<p>
+  <a href="https://www.claudeai.directory/launches/engkit-io" target="_blank" rel="noopener"><img src="https://www.claudeai.directory/badge/engkit-io?theme=dark" alt="EngKit.io - Listed on Claude AI Directory" height="44" /></a>
+</p>
+
+- **Official MCP Registry:** [`io.engkit/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/io.engkit%2Fmcp/versions/latest)
+- **Grok Build (Cursor) Directory:** [`grok-build.directory/plugins/engkitio-engineering-solvers`](https://grok-build.directory/plugins/engkitio-engineering-solvers)
+- **Glama MCP Directory:** [`glama.ai/mcp/connectors/io.engkit/mcp`](https://glama.ai/mcp/connectors/io.engkit/mcp)
+- **Claude AI Directory:** [`claudeai.directory/launches/engkit-io`](https://www.claudeai.directory/launches/engkit-io)
 
 
 **Live Streamable HTTP Endpoint:** [`https://mcp.engkit.io/v1`](https://mcp.engkit.io/v1)  
