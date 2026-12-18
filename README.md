@@ -61,14 +61,17 @@ Validation runs before metering — invalid inputs or unit mismatches cost `0` q
 - **API keys (`ek_live_...`)** can be generated at [engkit.io/mcp](https://engkit.io/mcp). Free accounts include **150 solver calls/month** (`Pro`: 5,000/mo, `Builder`: 25,000/mo).
 
 ## Registries & Directories
+
 | Directory | Details |
 | :--- | :--- |
 | <a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.engkit%2Fmcp/versions/latest"><img src="https://img.shields.io/badge/MCP_Registry-io.engkit%2Fmcp-0284C7?style=flat" alt="Official MCP Registry" /></a> | Verified domain namespace [`io.engkit/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/io.engkit%2Fmcp/versions/latest) |
 | <a href="https://glama.ai/mcp/connectors/io.engkit/mcp"><img src="https://glama.ai/mcp/connectors/io.engkit/mcp/badges/score.svg" alt="EngKit.io Engineering Solvers MCP connector – tool definition quality and endpoint health on Glama" /></a> | Schema quality and endpoint health on [Glama](https://glama.ai/mcp/connectors/io.engkit/mcp) |
 | <a href="https://mcptry.com/servers/io.engkit/mcp"><img src="https://img.shields.io/badge/mcptry-Live_Playground-0D9488?style=flat" alt="mcptry Playground" /></a> | Browser playground for zero-auth tools on [mcptry](https://mcptry.com/servers/io.engkit/mcp) |
 | <a href="https://mcpservers.org/servers/engkit-io-mcp"><img src="https://img.shields.io/badge/MCP_Servers-Directory-1E293B?style=flat" alt="MCP Servers Directory" /></a> | Server listing on [mcpservers.org](https://mcpservers.org/servers/engkit-io-mcp) |
+| <a href="https://geminicli.com/extensions/?name=BenDNKennedyengkitio-mcp"><img src="https://img.shields.io/badge/Gemini_CLI-Extension-4285F4?style=flat&logo=googlegemini&logoColor=white" alt="Gemini CLI Extension" /></a> | Official extension listing on [geminicli.com](https://geminicli.com/extensions/?name=BenDNKennedyengkitio-mcp) |
 | <a href="https://grok-build.directory/plugins/engkitio-engineering-solvers"><img src="https://img.shields.io/badge/Grok_Build-Plugin_Directory-4F46E5?style=flat" alt="Grok Build Directory" /></a> | Plugin listing on [Grok Build (Cursor) Directory](https://grok-build.directory/plugins/engkitio-engineering-solvers) |
 | <a href="https://www.claudeai.directory/launches/engkit-io" target="_blank" rel="noopener"><img src="https://www.claudeai.directory/badge/engkit-io?theme=dark" alt="EngKit.io - Listed on Claude AI Directory" height="36" /></a> | Listing on [Claude AI Directory](https://www.claudeai.directory/launches/engkit-io) |
+
 
 ## License
 
