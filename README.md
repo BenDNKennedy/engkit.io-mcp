@@ -5,22 +5,15 @@
 
 ## Registries & Directories
 
-<p>
-  <a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.engkit%2Fmcp/versions/latest"><img src="https://img.shields.io/badge/MCP_Registry-io.engkit%2Fmcp-0284C7?style=flat" alt="Official MCP Registry" /></a>
-  <a href="https://glama.ai/mcp/connectors/io.engkit/mcp"><img src="https://glama.ai/mcp/connectors/io.engkit/mcp/badges/score.svg" alt="EngKit.io Engineering Solvers MCP connector – tool definition quality and endpoint health on Glama" /></a>
-  <a href="https://mcptry.com/servers/io.engkit/mcp"><img src="https://img.shields.io/badge/mcptry-Live_Playground-0D9488?style=flat" alt="mcptry Playground" /></a>
-  <a href="https://grok-build.directory/plugins/engkitio-engineering-solvers"><img src="https://img.shields.io/badge/Grok_Build-Plugin_Directory-4F46E5?style=flat" alt="Grok Build Directory" /></a>
-</p>
+| Directory | Details |
+| :--- | :--- |
+| <a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.engkit%2Fmcp/versions/latest"><img src="https://img.shields.io/badge/MCP_Registry-io.engkit%2Fmcp-0284C7?style=flat" alt="Official MCP Registry" /></a> | Published under verified domain namespace [`io.engkit/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/io.engkit%2Fmcp/versions/latest) |
+| <a href="https://glama.ai/mcp/connectors/io.engkit/mcp"><img src="https://glama.ai/mcp/connectors/io.engkit/mcp/badges/score.svg" alt="EngKit.io Engineering Solvers MCP connector – tool definition quality and endpoint health on Glama" /></a> | Schema quality, security, and live endpoint health on [Glama](https://glama.ai/mcp/connectors/io.engkit/mcp) |
+| <a href="https://mcptry.com/servers/io.engkit/mcp"><img src="https://img.shields.io/badge/mcptry-Live_Playground-0D9488?style=flat" alt="mcptry Playground" /></a> | Test zero-auth discovery, unit conversion, and constant lookups in the browser on [mcptry](https://mcptry.com/servers/io.engkit/mcp) |
+| <a href="https://grok-build.directory/plugins/engkitio-engineering-solvers"><img src="https://img.shields.io/badge/Grok_Build-Plugin_Directory-4F46E5?style=flat" alt="Grok Build Directory" /></a> | 1-click plugin & MCP install via [Grok Build (Cursor) Directory](https://grok-build.directory/plugins/engkitio-engineering-solvers) |
+| <a href="https://www.claudeai.directory/launches/engkit-io" target="_blank" rel="noopener"><img src="https://www.claudeai.directory/badge/engkit-io?theme=dark" alt="EngKit.io - Listed on Claude AI Directory" height="36" /></a> | Community launch and install listing on [Claude AI Directory](https://www.claudeai.directory/launches/engkit-io) |
 
-<p>
-  <a href="https://www.claudeai.directory/launches/engkit-io" target="_blank" rel="noopener"><img src="https://www.claudeai.directory/badge/engkit-io?theme=dark" alt="EngKit.io - Listed on Claude AI Directory" height="44" /></a>
-</p>
 
-- **Official MCP Registry:** [`io.engkit/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/io.engkit%2Fmcp/versions/latest)
-- **Glama MCP Directory:** [`glama.ai/mcp/connectors/io.engkit/mcp`](https://glama.ai/mcp/connectors/io.engkit/mcp)
-- **Grok Build (Cursor) Directory:** [`grok-build.directory/plugins/engkitio-engineering-solvers`](https://grok-build.directory/plugins/engkitio-engineering-solvers)
-- **mcptry Playground:** [`mcptry.com/servers/io.engkit/mcp`](https://mcptry.com/servers/io.engkit/mcp)
-- **Claude AI Directory:** [`claudeai.directory/launches/engkit-io`](https://www.claudeai.directory/launches/engkit-io)
 
 
 **Live Streamable HTTP Endpoint:** [`https://mcp.engkit.io/v1`](https://mcp.engkit.io/v1)  
